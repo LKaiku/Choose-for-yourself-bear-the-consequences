@@ -6,7 +6,7 @@ setup(
     name=name,
     version="2.0.0",
     packages=[name],
-    package_data={name: ["viewer.html"]},
+    package_data={name: ["viewer.html", "records_viewer.html"]},
     data_files=[
         ("share/ament_index/resource_index/packages", ["resource/" + name]),
         ("share/" + name, ["package.xml"]),
@@ -22,6 +22,8 @@ setup(
             "sectors = lk_lidar_v2.node:main",
             "offline = lk_lidar_v2.offline:main",
             "align = lk_lidar_v2.calibration:main",
+            "field_report = lk_lidar_v2.records:main",
+            "field_inspect = lk_lidar_v2.inspect_ros:main",
         ],
     },
 )
